@@ -1,0 +1,8 @@
+.env
+.trae/
+__pycache__/
+*.pyc
+data/raw/
+*.egg-info/
+.venv/
+.ipynb_checkpoints/
