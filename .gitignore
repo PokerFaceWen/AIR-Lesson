@@ -1,8 +1,10 @@
 .env
 .trae/
+.DS_Store
 __pycache__/
 *.pyc
 data/raw/
 *.egg-info/
 .venv/
+rag/
 .ipynb_checkpoints/
